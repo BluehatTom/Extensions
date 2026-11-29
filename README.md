@@ -51,7 +51,9 @@ Automated checks cover navigation, search, context capture, source jumps, sideba
 
 ## Miami Course List Lightweight
 
-[Download Miami Course List Lightweight v1.10.0](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_10_0.zip)
+[Download Miami Course List Lightweight v1.10.1](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_10_1.zip)
+
+**New in v1.10.1:** Added **Download Course List CSV** in the Select & export courses accordion. This directly uses the university site's existing Export to CSV button for the **current search** with no checkbox selection required. The university site chooses CSV rows/columns and filename. The separate **checked-course CSV** option, its custom filename, Excel/PDF, schedule builder, and saved presets remain unchanged. Local browser tests passed; live post-search UI has not been verified.
 
 **New in v1.10.0:** Save and load multiple named draft schedules, print the **Monday–Friday visual calendar** to a separate PDF, and see conflict-aware alternative sections from Course List searches viewed in this browser. Exported selected-course and schedule tables now keep **all original columns together on one page wide**, but allow **extra pages vertically for additional rows**. PDF repeats column headings on each page; Excel prints one page wide with automatic height and repeating header rows. Exporting a schedule clears only the working draft; saved named schedules remain available.
 
@@ -72,6 +74,6 @@ Chrome/Edge extension for [Miami University's Course List](https://www.apps.miam
 
 To update without losing presets, **replace the files in your currently loaded extension folder**, then reload the extension on the Extensions page. You may also export a preset backup first. Detailed instructions and feature documentation are inside the ZIP's `README.md`.
 
-[Previous version v1.9.1](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_9_1.zip) · [Previous version v1.9.0](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_9_0.zip) · [v1.8.2](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_8_2.zip)
+[Previous version v1.10.0](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_10_0.zip) · [Previous version v1.9.1](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_9_1.zip) · [Previous version v1.9.0](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_9_0.zip) · [v1.8.2](https://github.com/BluehatTom/Extensions/raw/refs/heads/main/Miami_Course_List_Lightweight_v1_8_2.zip)
 
 *Local browser tests passed; the university's live post-search page layout has not yet been verified.*
